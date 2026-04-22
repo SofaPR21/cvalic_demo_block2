@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Zykova_b2_v1</string>
+    <string name="geometryCalc">Геометрический калькулятор</string>
+    <string name="viborFigure">Выбор фигуры</string>
+    <string name="vipolnitRaschet">Выполнить расчет</string>
+    <string-array name="figures">
+        <item>Треугольник</item>
+        <item>Круг</item>
+        <item>Ромб</item>
+    </string-array>
+</resources>
